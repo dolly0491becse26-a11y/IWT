@@ -1,4 +1,4 @@
-Experiment No. 4
+Experiment No. 5-6
 
 Title: Course Information Webpage Using HTML
 
