@@ -1,4 +1,4 @@
-Experiment No. 2: Personal Profile Webpage
+Experiment No. 1-2: Personal Profile Webpage
 
 Aim: Create a basic HTML5 webpage for a personal profile demonstrating HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
 
